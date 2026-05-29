@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am Anirudha Shinde, a fresher software developer with an interest in full-stack web development.<br><br>I am currently pursuing PG-DAC from CDAC, with a strong focus on Java and web technologies.<br><br>I work with Java, JavaScript, React.js, Node.js, and Express.js.<br><br>I am actively building projects and strengthening my problem-solving skills through DSA.
+I am Anirudha Shinde, a fresher software developer with an interest in full-stack web development.<br><br>Completed PG-DAC from CDAC Mumbai and B.E Computer from MET'S Institute of Engineering with a strong focus on Java and web technologies.<br><br>I work with Java, Spring Boot, JavaScript, React.js, Node.js, and Express.js, AWS , Docker.<br><br>I am actively building projects and strengthening my problem-solving skills through DSA.
 
 
 ## 🌐 Socials:
